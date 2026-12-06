@@ -6,8 +6,6 @@ Companion code for my blog post **[🧭 Ports and Adapters in a TypeScript Lambd
 
 Hexagonal architecture doesn't need ten layers of Java. This repo is a small order service that shows ports and adapters in a TypeScript Lambda: a domain core with the business rules, a handful of interfaces, and adapters you can swap. The tests run the use cases against in-memory adapters, so there's no AWS in sight, and the event publisher switches from EventBridge to SNS with one bit of CDK context. The domain and use cases don't change at all.
 
-<!-- JCDubs: add a line on why you built this, from your own work, once the post's intro is written. -->
-
 ## What's in here
 
 - **An order service** with two use cases: place an order and cancel it. Only a placed order can be cancelled.
